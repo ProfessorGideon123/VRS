@@ -1,12 +1,12 @@
 {
-  "name": "epms",
+  "name": "srms",
   "version": "1.0.0",
-  "description": "Employee Payroll Management System",
+  "description": "Sales Record Management System - DAB Enterprise Ltd",
   "scripts": {
     "dev": "concurrently \"npm run server\" \"npm run client\"",
-    "server": "cd backend && npm run dev",
-    "client": "cd frontend && npm run dev",
-    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install"
+    "server": "cd backend-project && npm run dev",
+    "client": "cd frontend-project && npm run dev",
+    "install-all": "npm install && cd backend-project && npm install && cd ../frontend-project && npm install"
   },
   "devDependencies": {
     "concurrently": "^8.2.2"
